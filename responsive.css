@@ -1,0 +1,2 @@
+@media(max-width:760px){.site-header{gap:9px;padding-inline:10px}.brand{flex-shrink:0;gap:5px;font-size:8px}.brand-mark{font-size:20px}nav{flex:1;min-width:0;justify-content:center;gap:7px;white-space:nowrap}nav a{font-size:9px}.motion-button{font-size:7px;padding:4px 5px;white-space:nowrap}.header-cta{display:none}}
+@media(max-width:340px){.site-header{gap:6px}.brand{font-size:7px}.brand-mark{font-size:18px}nav{gap:5px}nav a{font-size:8px}.motion-button{font-size:6px;padding:3px}}

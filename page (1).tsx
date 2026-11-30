@@ -1,0 +1,2 @@
+import Lab from "@/components/Lab";
+export default function LabPage(){return <main className="wrap min-h-screen"><div className="eyebrow">FREE-PLAY SIMULATOR</div><h1 style={{fontSize:"clamp(42px,6vw,70px)"}}>The BB84 lab.</h1><p className="lead">Set the channel. Invite Eve. See what Alice and Bob can infer.</p><p className="big-note">Teaching simulation only. It does not implement real quantum hardware, security proofs, or cryptographic protection.</p><Lab/></main>}
